@@ -428,9 +428,3 @@ This project demonstrates the practical application of full-stack web developmen
 9. Vercel Documentation — [https://vercel.com/docs](https://vercel.com/docs)
 10. MongoDB Atlas — [https://www.mongodb.com/cloud/atlas](https://www.mongodb.com/cloud/atlas)
 
----
-
-> **Note:** To convert this file to PDF, you can use:
-> - **VS Code**: Install "Markdown PDF" extension → Right click → "Markdown PDF: Export (pdf)"
-> - **Online**: Use [https://md2pdf.netlify.app](https://md2pdf.netlify.app)
-> - **Command Line**: `npx md-to-pdf PROJECT_REPORT.md`
