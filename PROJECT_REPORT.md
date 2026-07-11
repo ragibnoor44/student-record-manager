@@ -26,7 +26,7 @@
 
 This is to certify that the project entitled **"Student Record Manager"** is a bonafide work carried out by **Ragibnoor**, in partial fulfillment of the requirements for the award of **Internship** in **Lenovo Leap** during the academic session **2026**.
 
-**Signature of Guide** &emsp;&emsp;&emsp;&emsp; **Signature of HOD**
+
 
 ---
 
