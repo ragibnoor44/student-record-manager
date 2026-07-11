@@ -1,5 +1,9 @@
 # Student Record Manager 🎓
 
+## 🔗 Live Demo
+- **Frontend:** https://student-record-manager-seven.vercel.app
+- **Backend API:** https://student-record-manager-production-502d.up.railway.app/api/students
+
 A full-stack MERN (MongoDB, Express, React, Node.js) web application for managing student records.
 
 ## Features
@@ -27,7 +31,7 @@ A full-stack MERN (MongoDB, Express, React, Node.js) web application for managin
 
 ### 1. Clone the project
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ragibnoor44/student-record-manager.git
 cd student-record-manager
 ```
 
