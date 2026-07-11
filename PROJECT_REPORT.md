@@ -6,27 +6,25 @@
 
 ---
 
-**Submitted By:** [Your Name]  
-**Roll Number:** [Your Roll Number]  
-**Branch:** [Your Branch, e.g., Computer Science & Engineering]  
-**Semester:** [Your Semester]  
+**Submitted By:** [Ragibnoor]  
+**Branch:** [Computer Science & Engineering]  
+**Semester:** [7th Semester]  
 
 **Under the Guidance of:**  
-**[Guide Name]**  
-[Designation]
+**Lenovo Leap**  
+
 
 ---
 
-**[Your College Name]**  
-**[University Name]**  
-**[City, State]**  
-**[Session: 2024-2025]**
+**[Khwaja Moinuddin Chisti Language University,Lucknow]**  
+**[Uttar Pradesh]**  
+**[Session: 2026]**
 
 ---
 
 ## Certificate
 
-This is to certify that the project entitled **"Student Record Manager"** is a bonafide work carried out by **[Your Name]**, Roll No: **[Your Roll Number]**, in partial fulfillment of the requirements for the award of **[Your Degree]** in **[Your Branch]** during the academic session **[Session]**.
+This is to certify that the project entitled **"Student Record Manager"** is a bonafide work carried out by **Ragibnoor**, in partial fulfillment of the requirements for the award of **Internship** in **Lenovo Leap** during the academic session **2026**.
 
 **Signature of Guide** &emsp;&emsp;&emsp;&emsp; **Signature of HOD**
 
@@ -34,17 +32,14 @@ This is to certify that the project entitled **"Student Record Manager"** is a b
 
 ## Declaration
 
-I hereby declare that the project entitled **"Student Record Manager"** submitted for the degree of **[Your Degree]** is my original work and has not been submitted elsewhere for any other degree or diploma.
+I hereby declare that the project entitled **"Student Record Manager"** submitted for the degree of **Intership** is my original work and has not been submitted elsewhere for any other degree or diploma.
 
-**Date:** ___________  
-**Place:** ___________  
-**Signature:** ___________
 
 ---
 
 ## Acknowledgement
 
-I would like to express my sincere gratitude to my project guide **[Guide Name]** for their valuable guidance and support throughout this project. I am also thankful to the faculty members of the **[Department Name]** for their encouragement.
+I would like to express my sincere gratitude to my project guide **Lenovo Leap** for their valuable guidance and support throughout this project. 
 
 I would also like to thank my parents and friends for their constant motivation and support.
 
@@ -158,7 +153,7 @@ This project covers:
 ### Deployment
 | Platform | Purpose |
 |----------|---------|
-| **Render** | Backend hosting (free tier) |
+| **Railway** | Backend hosting (free tier) |
 | **Vercel** | Frontend hosting (free tier) |
 | **GitHub** | Version control and code hosting |
 
@@ -338,7 +333,7 @@ export const deleteStudent = (id) => API.delete(`/students/${id}`);
 
 ## 7. Screenshots
 
-*(Add screenshots of your running application here)*
+
 
 1. **Dashboard Page** — Shows stats cards, department/year breakdown, recent students
 2. **Student List Page** — Table with search, filter, edit and delete buttons
@@ -379,13 +374,13 @@ The application is deployed using free cloud services:
 | Component | Platform | URL |
 |-----------|----------|-----|
 | Database | MongoDB Atlas | Cloud cluster |
-| Backend | Render.com | https://your-app-api.onrender.com |
+| Backend | Railway.com | https://your-app-api.onrailway.com |
 | Frontend | Vercel | https://your-app.vercel.app |
 
 ### Deployment Steps:
 1. **MongoDB Atlas** — Create free cluster, get connection string
 2. **GitHub** — Push code to repository
-3. **Render** — Deploy backend with environment variables
+3. **Railway** — Deploy backend with environment variables
 4. **Vercel** — Deploy frontend with API URL
 
 *(Detailed steps available in DEPLOYMENT.md)*
@@ -429,7 +424,7 @@ This project demonstrates the practical application of full-stack web developmen
 5. Bootstrap 5 Documentation — [https://getbootstrap.com](https://getbootstrap.com)
 6. Mongoose Documentation — [https://mongoosejs.com](https://mongoosejs.com)
 7. Vite Documentation — [https://vitejs.dev](https://vitejs.dev)
-8. Render Documentation — [https://render.com/docs](https://render.com/docs)
+8. Railway Documentation — [https://railway.com/docs](https://railway.com/docs)
 9. Vercel Documentation — [https://vercel.com/docs](https://vercel.com/docs)
 10. MongoDB Atlas — [https://www.mongodb.com/cloud/atlas](https://www.mongodb.com/cloud/atlas)
 
